@@ -61,6 +61,7 @@ class _HomeState extends State<Home> {
                   itemCount: lista.length,
                   itemBuilder: (context, index) {
                     final Post post = lista[index];
+
                     return ListTile(
                       title: Text(post.title),
                       subtitle: Text("ID: ${post.id}"),
